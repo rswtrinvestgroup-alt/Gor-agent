@@ -1,0 +1,20 @@
+# Gizli anahtarlar — asla commit etmeyin
+.env
+.env.local
+.env.*.local
+
+# Python önbellek
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ajan çıktıları
+marketing_output/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
